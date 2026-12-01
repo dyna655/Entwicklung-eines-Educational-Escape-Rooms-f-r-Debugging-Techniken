@@ -38,7 +38,7 @@ Falls du die Escapp-Plattform lokal auf deinem Rechner betreiben möchtest, find
 
 ---
 
-## 3. Player-Variante der Debugging-Rätsel)
+## 3. Player-Variante der Debugging-Rätsel
 Für die praktischen Aufgaben des Escape Rooms benötigt man das hier bereitgestellte Java-Projekt, das die fehlerhaften Code-Komponenten sowie Testklassen enthält.
 
 Download: 
