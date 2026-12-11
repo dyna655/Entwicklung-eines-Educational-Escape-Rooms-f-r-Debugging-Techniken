@@ -20,7 +20,7 @@ public class EngineIgnitionTest {
 
     @AfterAll static void key() {
         if (testPassed) {
-            byte[] enc = {69, 78, 71, 73, 78, 69, 95, 79, 75};
+            byte[] enc = {69, 78, 71, 73, 78, 69, 95, 79, 75, 49, 48, 48, 53};
             System.out.println("ESCAPP-SCHLÜSSEL: " + new String(enc));
         }
     }
