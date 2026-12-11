@@ -21,7 +21,7 @@ public class GravityStabilizerTest {
 
     @AfterAll static void key() {
         if (testPassed) {
-            byte[] enc = {71, 82, 65, 86, 73, 84, 89, 95, 79, 75};
+            byte[] enc = {71, 82, 65, 86, 73, 84, 89, 95, 79, 75, 51, 56, 48, 51};
             System.out.println("ESCAPP-SCHLÜSSEL: " + new String(enc));
         }
     }
