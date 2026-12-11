@@ -20,7 +20,7 @@ public class OxygenInterfaceTest {
 
     @AfterAll static void key() {
         if (testPassed) {
-            byte[] enc = {79, 88, 89, 71, 69, 78, 95, 79, 75};
+            byte[] enc = {79, 88, 89, 71, 69, 78, 95, 79, 75, 54, 57, 52, 53};
             System.out.println("ESCAPP-SCHLÜSSEL: " + new String(enc));
         }
     }
