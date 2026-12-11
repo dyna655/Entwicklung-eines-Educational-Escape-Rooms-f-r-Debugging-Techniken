@@ -24,7 +24,7 @@ public class AirlockBufferTest {
 
     @AfterAll static void key() {
         if (testPassed) {
-            byte[] enc = {65, 73, 82, 76, 79, 67, 75, 95, 79, 75};
+            byte[] enc = {65, 73, 82, 76, 79, 67, 75, 95, 79, 75, 55, 55, 52, 51};
             System.out.println("ESCAPP-SCHLÜSSEL: " + new String(enc));
         }
     }
