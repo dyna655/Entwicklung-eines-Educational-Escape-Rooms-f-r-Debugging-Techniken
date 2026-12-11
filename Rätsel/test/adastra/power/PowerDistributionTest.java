@@ -21,7 +21,7 @@ public class PowerDistributionTest {
 
     @AfterAll static void key() {
         if (testPassed) {
-            byte[] enc = {80, 79, 87, 69, 82, 95, 79, 75};
+            byte[] enc = {80, 79, 87, 69, 82, 95, 79, 75, 57, 50, 50, 48};
             System.out.println("ESCAPP-SCHLÜSSEL: " + new String(enc));
         }
     }
