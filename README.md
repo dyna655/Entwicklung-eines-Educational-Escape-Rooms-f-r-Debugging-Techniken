@@ -44,3 +44,4 @@ Für die praktischen Aufgaben des Escape Rooms benötigt man das hier bereitgest
 Download: 
 1. Das Repository clonen und den Ordner Rätsel öffnen.
 2. Anschließend diesen in IDE wie IntelliJ als Projekt öffnen.
+3. Prüfen, ob Klassen kompiliert werden können. Falls nicht, notwendige Abhängigkeiten installieren (z.B. Maven).
