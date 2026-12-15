@@ -34,6 +34,7 @@ public class GravityStabilizerTest {
         assertTrue(stab.validateStabilizer(true, true, false), "Bei aktivem Reaktor und ausgerichtetem Gyro muss true zurückgegeben werden.");
         assertTrue(stab.validateStabilizer(true, false, true), "Bei aktivem Reaktor und aktivem Override muss true zurückgegeben werden.");
         testGyro = true;
+    }    
 
     @AfterAll static void key() {
         if (testPrecedencePassed && testReactor && testGyro) {
